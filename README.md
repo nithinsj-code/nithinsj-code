@@ -1,126 +1,135 @@
-<h1 align="center">Hi, I'm Nithin S J 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI/DS Student · Full-Stack AI Product Builder · AI Engineer</b><br>
-  I build and ship AI-powered products end to end — from LLM apps and RAG pipelines to polished, deployed web apps.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Nithin%20S%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Full-Stack%20AI%20Builder&descAlignY=60&descSize=18" width="100%" alt="Nithin S J" />
 
-<p align="center">
-  <a href="https://github.com/nithinsj-code"><img src="https://img.shields.io/badge/GitHub-nithinsj--code-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/nithin-sj"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:sjnithincode@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=I+build+AI+products+end+to+end;Voice+AI+%C2%B7+Computer+Vision+%C2%B7+LLM+apps;Idea+%E2%86%92+Prototype+%E2%86%92+Deploy" alt="Typing animation" />
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nithin--sj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithin-sj)
+[![Email](https://img.shields.io/badge/Email-sjnithincode-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjnithincode@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-nithinsj--code-181717?style=for-the-badge&logo=github)](https://github.com/nithinsj-code)
 
-## 👨‍💻 About Me
+</div>
 
-- 🎓 AI/DS Student
-- 🧠 Focused on **LLM applications, AI agents, computer vision and developer tools**
-- 🏆 Active in hackathons
-- 📍 India
+## 👋 About Me
 
----
+- 🎓 B.Tech **Artificial Intelligence & Data Science** (2025–2029), Sri Shakthi Institute of Engineering and Technology
+- 🧠 I work on **LLM apps, voice AI, computer vision** and developer tools
+- 💼 Freelance web developer
+- 🏆 Hackathons: **HackerRank Orchestrate** (Sep & Oct 2026), **EY Techathon 7.0**
+- 📍 Coimbatore, Tamil Nadu, India
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,vite,tailwind&perline=9" alt="Languages and frontend" />
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,express,supabase,postgres,pytorch,tensorflow,opencv,vercel&perline=9" alt="Backend, data, ML and deployment" />
 
-**Frontend**
+**Also:** Gemini · Groq · Ollama · FAISS · Playwright · Three.js · Leaflet · Zustand · Zod · Render · Kaggle
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+</div>
 
-**Backend & Databases**
+## 🔄 How I Build
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+```mermaid
+flowchart LR
+    A[💡 Real problem] --> B[📐 Plan and schema]
+    B --> C[⚙️ Backend<br/>FastAPI / Next.js routes]
+    B --> D[🎨 Frontend<br/>React / Next.js]
+    C --> E[🤖 AI layer<br/>Gemini / Groq / Ollama]
+    C --> F[(Supabase<br/>Auth + RLS)]
+    D --> G[🧪 Test]
+    E --> G
+    F --> G
+    G --> H[🚀 Deploy<br/>Vercel / Render]
+```
 
-**AI / ML**
-
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
----
+**For ML research:** data audit → frozen patient-level split → locked analysis plan → training → validation checks → one-shot test → local demo
 
 ## 🚀 Featured Projects
 
-### 📈 [Pitch2Scale](https://github.com/nithinsj-code/Pitch2Scale) — Startup Idea → Investor-Ready Deliverables
-Turns a raw startup idea into a full pitch package using a dual-LLM architecture.
-- Generates a **pitch deck outline, market analysis (TAM/SAM/SOM), speech script** and conversational **AI coach feedback**
-- **Dual-LLM routing:** Groq for fast generation, Gemini for deeper reasoning
-- Exports to **PDF and PowerPoint**; projects saved per user with Supabase Auth + Row Level Security
-- **Stack:** Next.js · TypeScript · Tailwind CSS · Supabase · Groq · Gemini · Zustand · Zod
+### 🩻 [Pediatric Wrist Fracture: Two-View Study](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction)
 
-### ✍️ [DraftRex](https://github.com/nithinsj-code/draftrex) — Multi-Client Voice Matching for Freelance Writers
-Build a voice profile per client from writing samples, then rewrite drafts to match each client's style — without mixing voices across accounts.
-- Per-client style profiles with auth and persistent storage
-- LLM rewriting powered by Groq (Llama 3.3 70B)
-- **Stack:** Next.js · FastAPI · Supabase (Auth + PostgreSQL) · Groq · Vercel · Render
+**Use:** Tests whether learning to fuse front and side wrist X-rays detects fractures better than simpler methods.<br/>
+**Why it matters:** Complex models should be checked against strong, simple baselines.
 
-### ♟️ [Sadhurangam](https://github.com/nithinsj-code/sadhurangam) — Real-Time Multiplayer Chess (Tamil Edition)
-A premium multiplayer chess app with a custom neumorphic UI.
-- **Low-latency real-time gameplay** with instant move sync via Supabase Realtime
-- Secure auth and game data protected by Supabase Auth + RLS; fully mobile responsive
-- **Stack:** React · Vite · chess.js · react-chessboard · Supabase · Vercel
+- Locked test set of **696 studies** from 636 patients (GRAZPEDWRI-DX)
+- Honest result: learned fusion showed **no supported gain** over the lateral view alone or score averaging
+- Score averaging reached **0.978 AUROC**
 
-### 🎨 [SketchGPT](https://github.com/nithinsj-code/SketchGPT) — Draw, and AI Guesses It
-Sketch on a digital canvas and let a Gemini vision model analyse and guess your drawing in real time.
-- Smooth HTML5 canvas drawing interface with a minimalist neo-brutalist design
-- Responsive on desktop and mobile; deployable on Vercel + Render
-- **Stack:** React · HTML5 Canvas · Flask · Gunicorn · Google Gemini API
+`PyTorch` `DenseNet121` `FastAPI` `Next.js`
+<sub>Research prototype, not for diagnosis.</sub>
 
-### 🎯 [Prep4Future AI](https://github.com/nithinsj-code/prep4future-ai) — AI Career Preparation Platform
-Takes a candidate from resume upload to interview readiness in one workflow.
-- **ATS resume scoring**, keyword-gap detection and section-wise feedback against a target job description
-- **Mock interviews** with voice input, answer evaluation and an AI career coach
-- Downloadable career-readiness PDF reports
-- **Stack:** React · TypeScript · FastAPI · Groq · PDF parsing · Vercel · Render
+### 🎙️ [JustSpeak (ஒன்று பேசு)](https://github.com/nithinsj-code/JustSpeak)
 
-### 🌿 [NaturoCrop](https://github.com/nithinsj-code/naturo-crop) — AI Farming Assistant
-Helps farmers detect plant diseases and plan their crops using ML and LLMs.
-- **Leaf-image disease detection** across 38 categories (MobileNetV2) with Llama 3 explanations and treatment plans
-- **Crop strategy generator** from location, soil nutrients (N, P, K, pH) and season
-- **Stack:** Python · FastAPI · TensorFlow/Keras · Llama 3 (Ollama) · HTML/CSS/JS
+**Use:** A voice-only Tamil/English agent that walks a person through an old-age pension application.<br/>
+**Why it matters:** Elderly people who struggle with online forms often depend on middlemen.
 
-### More work
-- [**JustSpeak**](https://github.com/nithinsj-code/JustSpeak) — voice-first Tamil digital-literacy agent for old-age pension applications (Python)
-- [**CropMate**](https://github.com/nithinsj-code/crop-mate) — AI crop recommendations for Indian farmers from soil and climate data
-- [**DocGenius**](https://github.com/nithinsj-code/doc-genius) — upload PDFs, extract content and ask questions about them
-- **DrRag, ResearchLens, Nitz, BRIDGE** — AI document Q&A SaaS, research companion, terminal coding assistant and a cross-platform AI-chat Chrome extension
+- No reading or typing needed
+- Asks again when it may have misheard, and reads details back for confirmation
 
----
+`React` `FastAPI` `Gemini` `Supabase` `Three.js` `Playwright`
 
-## 🎯 Currently
+### 📈 [Pitch2Scale](https://github.com/nithinsj-code/Pitch2Scale)
 
-- 🔨 Building and shipping new AI products
-- 📚 Going deeper on LLM apps, agents and evaluation
-- 🤝 Open to **internships, full-time roles and freelance work**
+**Use:** Turns a raw startup idea into a pitch deck outline, market analysis, speech script and AI coach feedback.<br/>
+**Why it matters:** It gives founders a structured first draft to take to investors.
 
----
+- Dual-LLM routing: **Groq** for speed, **Gemini** for depth
+- Exports to PDF and PowerPoint
 
-## 📫 Let's Connect
+`Next.js` `TypeScript` `Supabase` `Zustand` `Zod`
 
-I'm happy to talk about AI products, collaborations or opportunities — reach out via [LinkedIn](https://www.linkedin.com/in/nithin-sj) or [email](mailto:sjnithincode@gmail.com).
+### ⚡ [WaitWise EV](https://github.com/nithinsj-code/waitwise-ev)
 
-<p align="center"><i>⭐ If you like any of my projects, a star goes a long way!</i></p>
+**Use:** Ranks charging stations by travel time + waiting time + charging time.<br/>
+**Why it matters:** The nearest station isn't always the quickest one.
+
+- Maps **2,631 real Tamil Nadu stations** from the open EV Charge India dataset
+- Queues and wait times are **simulated estimates**, not live data
+
+`Next.js` `TypeScript` `Leaflet` `OpenStreetMap` `Tailwind`
+
+### ♟️ [Sadhurangam](https://github.com/nithinsj-code/sadhurangam)
+
+**Use:** Real-time multiplayer chess with a neumorphic design.<br/>
+**Why it matters:** A Tamil identity for a classic game, and hands-on practice with real-time sync.
+
+- Instant move sync through Supabase Realtime
+- Accounts and game data protected with Auth and Row Level Security
+
+`React` `Vite` `Supabase` `chess.js`
+
+## 🧪 More Projects
+
+| Project | What it does |
+|---|---|
+| [Prep4Future AI](https://github.com/nithinsj-code/prep4future-ai) | Resume analysis and interview preparation |
+| [DraftRex](https://github.com/nithinsj-code/draftrex) | Rewrites drafts in each client's writing voice |
+| [XBridge](https://github.com/nithinsj-code/xbridge) | Chrome extension to continue AI chats across platforms |
+| [Cropmate](https://github.com/nithinsj-code/naturo-crop) | Plant disease detection and farming advice |
+| [DocGenius](https://github.com/nithinsj-code/doc-genius) | Ask questions about your PDFs |
+| [SketchGPT](https://github.com/nithinsj-code/SketchGPT) | AI that guesses what you draw |
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/stats.svg" width="100%" alt="Contributions, active days and streaks in the last 12 months" />
+<sub>Last 12 months</sub>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
+
+**Open to internships, freelance work and collaboration.** Let's build something.
+</div>
