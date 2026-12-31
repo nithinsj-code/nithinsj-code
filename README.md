@@ -102,17 +102,34 @@ research-only notice.
 
 ---
 
-### How JustSpeak runs
+### What I built
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-  <img alt="JustSpeak state machine showing greeting, intent capture, slot filling with a three-retry mishear loop, confirmation with repeat or correct branch, submit, and done" src="./assets/pipeline-dark.svg" width="100%">
-</picture>
+**pediatric-wrist-fracture-two-view-prediction** — I built a reproducible two-view (AP + lateral)
+DenseNet121 research study on GRAZPEDWRI-DX with patient-level splits, calibration, Grad-CAM
+visualizations, and an in-memory FastAPI + Next.js demo. On 696 locked first-visit test studies
+(636 patients), learned fusion (`0.9757` AUROC) showed no statistically supported gain over the
+lateral view alone (`0.9759`) or score averaging (`0.9783`). *Research use only, not for diagnosis.*
 
-Audio moves through a strict state machine in Tamil or English. Unclear turns loop back into
-`SLOT_FILLING` up to three times before offering a skip, and confirmation lets the caller repeat or
-correct a value before saving to Supabase.
+**JustSpeak** — I built a voice-first Tamil and English agent that guides elderly users through an
+old-age pension application with zero reading or typing. It combines speech extraction, a strict
+state machine, read-back confirmation, mid-flow slot updates, and Playwright form automation against
+a mock portal. [Live demo](https://justspeak-z.vercel.app) · [Source](https://github.com/nithinsj-code/JustSpeak).
+
+**Pitch2Scale** — I built a dual-LLM startup workspace that turns a raw idea into a pitch deck
+outline, market analysis, speech script, and coach feedback, complete with PDF and PPTX export.
+Requests route to Groq for speed and Gemini for deeper reasoning, with projects saved in Supabase.
+[Live demo](https://pitch2scale.vercel.app) · [Source](https://github.com/nithinsj-code/Pitch2Scale).
+
+**WaitWise EV** — I built an EV charging planner that ranks 2,631 Tamil Nadu stations from the open
+EV Charge India dataset by travel + arrival wait + charging time on an interactive Leaflet map.
+Includes battery reach estimates, brand filters, a charging countdown timer, and wait-log CSV
+export. *All wait times, occupancy, and queues are simulated estimates, not live data.*
+[Live demo](https://waitwise-ev.vercel.app) · [Source](https://github.com/nithinsj-code/waitwise-ev).
+
+**Sadhurangam** — I built a real-time multiplayer chess web app with a soft neumorphic UI and
+Tamil-themed identity. It uses `chess.js` for move validation and replay, backed by Supabase Auth,
+Realtime move sync, and Row Level Security.
+[Live demo](https://sadhurangam.vercel.app) · [Source](https://github.com/nithinsj-code/sadhurangam).
 
 ---
 
