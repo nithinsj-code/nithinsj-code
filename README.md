@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Nithin%20S%20J&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20AI%20%26%20Data%20Science%20%7C%20Full-Stack%20AI%20Builder&descAlignY=60&descSize=18" width="100%" alt="Nithin S J" />
+<img src="./assets/header.svg" width="100%" alt="Nithin S J — B.Tech AI & Data Science | Full-Stack AI Builder" />
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=2EA043&center=true&vCenter=true&width=520&lines=Solo+full-stack+AI+product+builder;Freelance+web+developer;Voice+AI+%C2%B7+LLM+apps+%C2%B7+Computer+vision" alt="Typing tagline" />
 
@@ -147,7 +149,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 **Open to internships and freelance work.** Reach out on [LinkedIn](https://www.linkedin.com/in/nithin-sj) or via [sjnithincode@gmail.com](mailto:sjnithincode@gmail.com).
 

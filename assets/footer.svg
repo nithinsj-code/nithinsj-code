@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c5364" />
+      <stop offset="50%" stop-color="#203a43" />
+      <stop offset="100%" stop-color="#0f2027" />
+    </linearGradient>
+    <linearGradient id="footerGradSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c5364" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#142d38" stop-opacity="0.65" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes fwaveA {
+      0%, 100% {
+        d: path("M0,38 C180,6 360,72 540,34 C700,2 810,58 900,40 L900,100 L0,100 Z");
+      }
+      50% {
+        d: path("M0,48 C170,74 350,6 540,46 C710,78 820,12 900,48 L900,100 L0,100 Z");
+      }
+    }
+    @keyframes fwaveB {
+      0%, 100% {
+        d: path("M0,26 C200,62 390,4 590,32 C740,56 830,14 900,28 L900,100 L0,100 Z");
+      }
+      50% {
+        d: path("M0,34 C190,4 380,66 580,26 C730,2 825,60 900,34 L900,100 L0,100 Z");
+      }
+    }
+    .fw1 { animation: fwaveA 11s ease-in-out infinite; }
+    .fw2 { animation: fwaveB 15s ease-in-out infinite; }
+  </style>
+
+  <path class="fw2" fill="url(#footerGradSoft)" d="M0,26 C200,62 390,4 590,32 C740,56 830,14 900,28 L900,100 L0,100 Z" />
+  <path class="fw1" fill="url(#footerGrad)" d="M0,38 C180,6 360,72 540,34 C700,2 810,58 900,40 L900,100 L0,100 Z" />
+</svg>

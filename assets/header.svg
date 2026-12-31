@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="Nithin S J — B.Tech AI &amp; Data Science | Full-Stack AI Builder">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f2027" />
+      <stop offset="50%" stop-color="#203a43" />
+      <stop offset="100%" stop-color="#2c5364" />
+    </linearGradient>
+    <linearGradient id="headerGradSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142d38" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#2c5364" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .name {
+      font: 700 54px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #ffffff;
+      letter-spacing: -0.5px;
+    }
+    .desc {
+      font: 500 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #d8e6ec;
+      letter-spacing: 0.2px;
+    }
+    @keyframes waveA {
+      0%, 100% {
+        d: path("M0,158 C180,198 360,122 540,162 C700,196 810,138 900,156 L900,0 L0,0 Z");
+      }
+      50% {
+        d: path("M0,148 C170,118 350,198 540,152 C710,112 820,188 900,148 L900,0 L0,0 Z");
+      }
+    }
+    @keyframes waveB {
+      0%, 100% {
+        d: path("M0,170 C200,132 390,204 590,166 C740,138 830,186 900,168 L900,0 L0,0 Z");
+      }
+      50% {
+        d: path("M0,162 C190,202 380,128 580,174 C730,204 825,140 900,162 L900,0 L0,0 Z");
+      }
+    }
+    .w1 { animation: waveA 10s ease-in-out infinite; }
+    .w2 { animation: waveB 14s ease-in-out infinite; }
+  </style>
+
+  <path class="w2" fill="url(#headerGradSoft)" d="M0,170 C200,132 390,204 590,166 C740,138 830,186 900,168 L900,0 L0,0 Z" />
+  <path class="w1" fill="url(#headerGrad)" d="M0,158 C180,198 360,122 540,162 C700,196 810,138 900,156 L900,0 L0,0 Z" />
+
+  <text x="450" y="92" text-anchor="middle" class="name">Nithin S J</text>
+  <text x="450" y="128" text-anchor="middle" class="desc">B.Tech AI &amp; Data Science  |  Full-Stack AI Builder</text>
+</svg>
