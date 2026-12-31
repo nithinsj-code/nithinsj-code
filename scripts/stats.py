@@ -1,9 +1,9 @@
-"""Generate a theme-aware GitHub activity stats SVG using the GitHub GraphQL API.
+"""Generate compact light and dark GitHub activity stats SVGs via GraphQL API.
 
 Standard library only. Reads GITHUB_TOKEN from the environment (never hardcoded).
 Usage:
-    GITHUB_TOKEN=... python scripts/stats.py --user nithinsj-code --out dist/stats.svg
-    python scripts/stats.py --sample --out /tmp/stats-sample.svg
+    GITHUB_TOKEN=... python scripts/stats.py --user nithinsj-code --out-dir dist
+    python scripts/stats.py --sample --out-dir /tmp/stats-preview
 """
 
 from __future__ import annotations
@@ -19,6 +19,29 @@ import urllib.request
 from typing import Any
 
 GRAPHQL_URL = "https://api.github.com/graphql"
+
+DARK = {
+    "name": "dark",
+    "bg": "#0d1117",
+    "surface": "#161b22",
+    "border": "#30363d",
+    "text": "#e6edf3",
+    "muted": "#8b949e",
+    "accent": "#14b8a6",
+}
+
+LIGHT = {
+    "name": "light",
+    "bg": "#ffffff",
+    "surface": "#f6f8fa",
+    "border": "#d0d7de",
+    "text": "#1f2328",
+    "muted": "#59636e",
+    "accent": "#0d9488",
+}
+
+FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+FONT_MONO = 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace'
 
 QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -117,7 +140,6 @@ def compute_stats(
         else:
             run = 0
 
-    # Current streak: allow today to have 0 commits if yesterday had > 0
     current_streak = 0
     current_end = ""
     current_start = ""
@@ -155,88 +177,59 @@ def compute_stats(
 
 
 def _fmt_short(iso_date: str) -> str:
-    parsed = dt.date.fromisoformat(iso_date)
-    return parsed.strftime("%b %d")
+    return dt.date.fromisoformat(iso_date).strftime("%b %d")
 
 
 def _fmt_num(n: int) -> str:
     return f"{n:,}"
 
 
-def render_svg(stats: dict[str, Any], login: str) -> str:
-    """Render a responsive, light/dark-mode-aware SVG summary card."""
+def render_svg(stats: dict[str, Any], login: str, pal: dict[str, str]) -> str:
+    """Render a compact themed SVG card matching the teal + GitHub Primer palette."""
     safe_login = html.escape(login)
     period = html.escape(stats["period_range"])
 
-    cards = [
-        ("Contributions", _fmt_num(stats["total"]), period, "#22c55e"),
-        ("Active Days", _fmt_num(stats["active_days"]), "Days with commits", "#3b82f6"),
-        ("Longest Streak", f"{_fmt_num(stats['longest_streak'])}d", stats["longest_range"], "#a855f7"),
-        ("Current Streak", f"{_fmt_num(stats['current_streak'])}d", stats["current_range"], "#f59e0b"),
+    items = [
+        ("CONTRIBUTIONS", _fmt_num(stats["total"]), period),
+        ("ACTIVE DAYS", _fmt_num(stats["active_days"]), "last 12 months"),
+        ("LONGEST STREAK", f"{_fmt_num(stats['longest_streak'])}d", stats["longest_range"]),
+        ("CURRENT STREAK", f"{_fmt_num(stats['current_streak'])}d", stats["current_range"]),
     ]
 
-    width = 860
-    height = 172
-    pad = 20
-    gap = 14
-    card_w = (width - 2 * pad - 3 * gap) / 4
-    card_h = 104
-    card_y = 48
+    w, h = 1000, 120
+    pad = 24
+    col_w = (w - 2 * pad) / 4
 
-    card_svg_parts: list[str] = []
-    for i, (label, value, sub, accent) in enumerate(cards):
-        x = pad + i * (card_w + gap)
-        cx = x + card_w / 2
-        card_svg_parts.append(
-            f"""
-    <g>
-      <rect x="{x:.1f}" y="{card_y}" width="{card_w:.1f}" height="{card_h}" rx="12" class="tile"/>
-      <rect x="{x + 18:.1f}" y="{card_y}" width="{card_w - 36:.1f}" height="3" rx="1.5" fill="{accent}"/>
-      <text x="{cx:.1f}" y="{card_y + 30}" text-anchor="middle" class="label">{html.escape(label)}</text>
-      <text x="{cx:.1f}" y="{card_y + 66}" text-anchor="middle" class="value">{html.escape(value)}</text>
-      <text x="{cx:.1f}" y="{card_y + 88}" text-anchor="middle" class="sub">{html.escape(sub)}</text>
-    </g>"""
+    cols: list[str] = []
+    for i, (label, value, sub) in enumerate(items):
+        x = pad + i * col_w
+        cx = x + col_w / 2
+        if i > 0:
+            cols.append(f'<line x1="{x:.1f}" y1="26" x2="{x:.1f}" y2="{h - 26}" stroke="{pal["border"]}" stroke-width="1"/>')
+        cols.append(
+            f'<text x="{cx:.1f}" y="40" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" '
+            f'letter-spacing="1.1" fill="{pal["accent"]}" font-weight="700">{html.escape(label)}</text>'
+        )
+        cols.append(
+            f'<text x="{cx:.1f}" y="76" text-anchor="middle" font-family="{FONT_SANS}" font-size="30" '
+            f'font-weight="700" fill="{pal["text"]}">{html.escape(value)}</text>'
+        )
+        cols.append(
+            f'<text x="{cx:.1f}" y="97" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" '
+            f'fill="{pal["muted"]}">{html.escape(sub)}</text>'
         )
 
-    cards_markup = "".join(card_svg_parts)
-    updated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d UTC")
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="GitHub activity stats for {safe_login}">
-  <style>
-    :root {{
-      --bg: #ffffff;
-      --border: #d0d7de;
-      --tile-bg: #f6f8fa;
-      --tile-border: #e1e4e8;
-      --title: #1f2328;
-      --muted: #656d76;
-      --value: #0f172a;
-    }}
-    @media (prefers-color-scheme: dark) {{
-      :root {{
-        --bg: #0d1117;
-        --border: #30363d;
-        --tile-bg: #161b22;
-        --tile-border: #30363d;
-        --title: #e6edf3;
-        --muted: #8b949e;
-        --value: #f0f6fc;
-      }}
-    }}
-    .bg {{ fill: var(--bg); stroke: var(--border); stroke-width: 1; }}
-    .tile {{ fill: var(--tile-bg); stroke: var(--tile-border); stroke-width: 1; }}
-    .title {{ font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--title); }}
-    .meta {{ font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--muted); }}
-    .label {{ font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--muted); letter-spacing: 0.4px; text-transform: uppercase; }}
-    .value {{ font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--value); }}
-    .sub {{ font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: var(--muted); }}
-  </style>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" class="bg"/>
-  <text x="{pad}" y="30" class="title">@{safe_login} · Last 12 Months</text>
-  <text x="{width - pad}" y="30" text-anchor="end" class="meta">Updated {html.escape(updated)}</text>
-  {cards_markup}
-</svg>
-"""
+    return "\n".join(
+        [
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+            f'role="img" aria-label="GitHub activity stats for {safe_login}">',
+            f'  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="10" fill="{pal["surface"]}" stroke="{pal["border"]}" stroke-width="1"/>',
+            f'  <rect x="24" y="0" width="90" height="3" rx="1.5" fill="{pal["accent"]}"/>',
+            *cols,
+            "</svg>",
+            "",
+        ]
+    )
 
 
 def sample_days() -> list[dict[str, Any]]:
@@ -245,12 +238,12 @@ def sample_days() -> list[dict[str, Any]]:
     days: list[dict[str, Any]] = []
     for offset in range(364, -1, -1):
         d = today - dt.timedelta(days=offset)
-        if offset < 12:
-            count = 3 + (offset % 4)
-        elif 100 <= offset <= 124:
-            count = 2 + (offset % 5)
-        elif offset % 3 == 0:
-            count = 1 + (offset % 6)
+        if offset < 8:
+            count = 2 + (offset % 3)
+        elif 100 <= offset <= 118:
+            count = 1 + (offset % 4)
+        elif offset % 5 == 0:
+            count = 1 + (offset % 5)
         else:
             count = 0
         days.append({"date": d.isoformat(), "contributionCount": count})
@@ -258,9 +251,9 @@ def sample_days() -> list[dict[str, Any]]:
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Generate GitHub activity stats.svg")
+    parser = argparse.ArgumentParser(description="Generate light and dark GitHub activity stats SVGs")
     parser.add_argument("--user", default=os.environ.get("GITHUB_USER", "nithinsj-code"), help="GitHub username")
-    parser.add_argument("--out", default="stats.svg", help="Output SVG file path")
+    parser.add_argument("--out-dir", default=".", help="Directory to write stats.svg and stats-dark.svg")
     parser.add_argument("--sample", action="store_true", help="Use sample data instead of calling GitHub API")
     return parser.parse_args(argv)
 
@@ -279,16 +272,16 @@ def main(argv: list[str] | None = None) -> int:
         total, days = fetch_contribution_days(args.user, token)
 
     stats = compute_stats(days, total_override=total)
-    svg = render_svg(stats, args.user)
+    os.makedirs(args.out_dir, exist_ok=True)
 
-    out_dir = os.path.dirname(os.path.abspath(args.out))
-    if out_dir:
-        os.makedirs(out_dir, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as f:
-        f.write(svg)
+    for pal, filename in ((LIGHT, "stats.svg"), (DARK, "stats-dark.svg")):
+        out_path = os.path.join(args.out_dir, filename)
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(render_svg(stats, args.user, pal))
+        print(f"Wrote {out_path}")
 
     print(
-        f"Wrote {args.out}: total={stats['total']}, active_days={stats['active_days']}, "
+        f"Stats: total={stats['total']}, active_days={stats['active_days']}, "
         f"longest_streak={stats['longest_streak']}, current_streak={stats['current_streak']}"
     )
     return 0

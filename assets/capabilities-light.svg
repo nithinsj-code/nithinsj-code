@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Capability map across five areas tied to real repositories">
+<rect x="0.5" y="0.5" width="999" height="289" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<defs><pattern id="dots-light" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#e5e9ee"/></pattern></defs>
+<rect x="1" y="1" width="998" height="288" rx="9" fill="url(#dots-light)" opacity="0.9"/>
+<text x="36" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#0d9488" font-weight="700">CAPABILITY MAP</text>
+<text x="964" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#59636e">each area anchored to a shipped repo</text>
+<line x1="123.2" y1="250" x2="876.8" y2="250" stroke="#d0d7de" stroke-width="2"/>
+<line x1="123.2" y1="250" x2="876.8" y2="250" stroke="#0d9488" stroke-width="2" stroke-dasharray="10 14" opacity="0.65"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.6s" repeatCount="indefinite"/></line>
+<circle cy="250" r="4.5" fill="#0d9488"><animate attributeName="cx" values="123.2;876.8;123.2" dur="7s" repeatCount="indefinite"/></circle>
+<rect x="36.0" y="60" width="174.4" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<rect x="50.0" y="60" width="146.4" height="3" rx="1.5" fill="#0d9488"/>
+<text x="50.0" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#0d9488" font-weight="700">01</text>
+<text x="50.0" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">LLM Apps &amp; Agents</text>
+<text x="50.0" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">Dual-LLM routing, RAG,</text>
+<text x="50.0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">voice-style rewriting</text>
+<rect x="48.0" y="180" width="150.4" height="28" rx="6" fill="#e6f7f5" stroke="#0d9488" stroke-width="0.8" opacity="0.95"/>
+<text x="123.2" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.0" fill="#1f2328">Pitch2Scale · draftrex</text>
+<line x1="123.2" y1="226" x2="123.2" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="123.2" cy="250" r="4.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<rect x="224.4" y="60" width="174.4" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<rect x="238.4" y="60" width="146.4" height="3" rx="1.5" fill="#0d9488"/>
+<text x="238.4" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#0d9488" font-weight="700">02</text>
+<text x="238.4" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Voice AI</text>
+<text x="238.4" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">Tamil/EN speech-only,</text>
+<text x="238.4" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">retry &amp; read-back flow</text>
+<rect x="236.4" y="180" width="150.4" height="28" rx="6" fill="#e6f7f5" stroke="#0d9488" stroke-width="0.8" opacity="0.95"/>
+<text x="311.6" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.0" fill="#1f2328">JustSpeak</text>
+<line x1="311.6" y1="226" x2="311.6" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="311.6" cy="250" r="4.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<rect x="412.8" y="60" width="174.4" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<rect x="426.8" y="60" width="146.4" height="3" rx="1.5" fill="#0d9488"/>
+<text x="426.8" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#0d9488" font-weight="700">03</text>
+<text x="426.8" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Computer Vision</text>
+<text x="426.8" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">16-bit X-ray study,</text>
+<text x="426.8" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">Grad-CAM &amp; calibration</text>
+<rect x="424.8" y="180" width="150.4" height="28" rx="6" fill="#e6f7f5" stroke="#0d9488" stroke-width="0.8" opacity="0.95"/>
+<text x="500.0" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.0" fill="#1f2328">wrist-fracture · naturo</text>
+<line x1="500.0" y1="226" x2="500.0" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="500.0" cy="250" r="4.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<rect x="601.2" y="60" width="174.4" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<rect x="615.2" y="60" width="146.4" height="3" rx="1.5" fill="#0d9488"/>
+<text x="615.2" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#0d9488" font-weight="700">04</text>
+<text x="615.2" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Full-Stack Web</text>
+<text x="615.2" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">Next.js &amp; React apps,</text>
+<text x="615.2" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">maps, timers, realtime</text>
+<rect x="613.2" y="180" width="150.4" height="28" rx="6" fill="#e6f7f5" stroke="#0d9488" stroke-width="0.8" opacity="0.95"/>
+<text x="688.4" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.0" fill="#1f2328">waitwise · sadhurangam</text>
+<line x1="688.4" y1="226" x2="688.4" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="688.4" cy="250" r="4.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+<rect x="789.6" y="60" width="174.4" height="166" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<rect x="803.6" y="60" width="146.4" height="3" rx="1.5" fill="#0d9488"/>
+<text x="803.6" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#0d9488" font-weight="700">05</text>
+<text x="803.6" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Backend &amp; Data</text>
+<text x="803.6" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">FastAPI, Supabase RLS,</text>
+<text x="803.6" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#59636e">Postgres &amp; validation</text>
+<rect x="801.6" y="180" width="150.4" height="28" rx="6" fill="#e6f7f5" stroke="#0d9488" stroke-width="0.8" opacity="0.95"/>
+<text x="876.8" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.0" fill="#1f2328">doc-genius · prep4future</text>
+<line x1="876.8" y1="226" x2="876.8" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="876.8" cy="250" r="4.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.8"/>
+</svg>

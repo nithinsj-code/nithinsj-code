@@ -1,156 +1,141 @@
-<div align="center">
-
-<img src="./assets/header.svg" width="100%" alt="Nithin S J — B.Tech AI & Data Science | Full-Stack AI Builder" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=2EA043&center=true&vCenter=true&width=520&lines=Solo+full-stack+AI+product+builder;Freelance+web+developer;Voice+AI+%C2%B7+LLM+apps+%C2%B7+Computer+vision" alt="Typing tagline" />
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nithin--sj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithin-sj)
-[![Email](https://img.shields.io/badge/Email-sjnithincode%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjnithincode@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-nithinsj--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nithinsj-code)
-
-</div>
-
----
-
-## About Me
-
-I'm **Nithin S J**, a B.Tech **Artificial Intelligence and Data Science** student.
-
-I build full-stack AI products solo—from idea and schema to deployment. I also take on freelance web development projects.
-
-Most of my work focuses on LLM apps, voice interfaces, computer vision, and practical web tools.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,vite,tailwind&perline=9" alt="Languages and frontend stack" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,express,supabase,postgres,pytorch,tensorflow,vercel&perline=8" alt="Backend, data, ML, and hosting stack" />
-
-<br/>
-
-**Also in my repos:** Google Gemini · Groq · OpenAI SDK · Ollama · FAISS · Playwright · Three.js · Leaflet · Zustand · Zod · pytest · Render · Netlify · Kaggle
-
-</div>
-
----
-
-## How I Build
-
-```mermaid
-flowchart LR
-    A[Problem] --> B[Plan & Schema]
-    B --> C[UI<br/>Next.js / React + Vite]
-    B --> D[API<br/>FastAPI / Next.js Routes]
-    D --> E[AI Layer<br/>Gemini / Groq / Ollama]
-    D --> F[(Supabase<br/>Auth + Postgres + RLS)]
-    C --> G[Test & Verify]
-    E --> G
-    F --> G
-    G --> H[Ship<br/>Vercel / Render]
-```
-
-**For ML research:** data audit → frozen patient-level split → locked analysis plan → training → validation checks → one-shot test → local demo.
-
----
-
-## Featured Projects
-
-### 1. [pediatric-wrist-fracture-two-view-prediction](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction)
-
-> **Research use only — not for diagnosis.**
-
-- **What it does:** Tests whether a DenseNet121 model that learns to fuse AP and lateral pediatric wrist X-rays outperforms a single view or simple score averaging on **GRAZPEDWRI-DX**.
-- **Why it matters:** Reports a **negative result honestly**. On the locked test set (696 first-visit studies, 636 patients), learned fusion (`C`: 0.9757 AUROC) showed **no statistically supported improvement** over the lateral view alone (`A_lat`: 0.9759) or score averaging (`B_mean`: 0.9783, Brier 0.0431).
-- **Stack:** `PyTorch` · `torchvision` · `FastAPI` · `Next.js` · `pytest` · `Kaggle`
-
----
-
-### 2. [JustSpeak (ஒன்று பேசு)](https://github.com/nithinsj-code/JustSpeak) · [Live Demo](https://justspeak-z.vercel.app)
-
-- **What it does:** Voice-first Tamil and English agent that guides elderly users through an old-age pension application with zero reading or typing.
-- **Why it matters:** Removes form and literacy barriers by using speech extraction, mishear recovery, read-back confirmation, and a strict backend state machine.
-- **Stack:** `Python` · `FastAPI` · `Google Gemini` · `gTTS` · `Playwright` · `Supabase` · `React` · `Vite` · `Tailwind CSS` · `Three.js` · `Framer Motion`
-
----
-
-### 3. [Pitch2Scale](https://github.com/nithinsj-code/Pitch2Scale) · [Live Demo](https://pitch2scale.vercel.app)
-
-- **What it does:** Turns a raw startup idea into a pitch deck outline, market analysis, speech script, AI coach feedback, and downloadable PDF/PPTX exports.
-- **Why it matters:** Uses dual-LLM routing—Groq for fast generation and Gemini for deeper reasoning—so founders can go from rough idea to structured draft quickly.
-- **Stack:** `Next.js 16` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Groq` · `Google Gemini` · `Zustand` · `Zod` · `jsPDF` · `PptxGenJS`
-
----
-
-### 4. [waitwise-ev](https://github.com/nithinsj-code/waitwise-ev) · [Live Demo](https://waitwise-ev.vercel.app)
-
-- **What it does:** Estimates total EV charging time—travel + arrival wait + charging—across **2,631 Tamil Nadu stations** from the open EV Charge India dataset (plus 2 reference test stations).
-- **Why it matters:** Helps riders compare reachable stations by total time instead of distance alone, and lets them log actual waits against estimates. **Wait times, occupancy, and queues are simulated estimates, not live data.**
-- **Stack:** `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `Leaflet` · `OpenStreetMap` · `Lucide React`
-
----
-
-### 5. [sadhurangam](https://github.com/nithinsj-code/sadhurangam) · [Live Demo](https://sadhurangam.vercel.app)
-
-- **What it does:** Real-time multiplayer chess web app with a soft neumorphic interface and Tamil-themed identity.
-- **Why it matters:** Pairs low-latency move sync via Supabase Realtime with Supabase Auth and Row Level Security in a responsive browser experience.
-- **Stack:** `React` · `Vite` · `Supabase` · `chess.js` · `react-chessboard` · `Framer Motion` · `Lucide React`
-
----
-
-## Other Projects
-
-| Project | What it does | Primary Stack |
-| --- | --- | --- |
-| [draftrex](https://github.com/nithinsj-code/draftrex) | Multi-client voice matching that rewrites drafts in each client's style | Next.js, FastAPI, Supabase, Groq |
-| [prep4future-ai](https://github.com/nithinsj-code/prep4future-ai) | Career platform with ATS resume scoring, mock interviews, and coaching | React, TypeScript, FastAPI, Groq |
-| [doc-genius](https://github.com/nithinsj-code/doc-genius) | PDF Q&A and content generation using embeddings and vector search | FastAPI, Google Gemini, FAISS, JS |
-| [crop-mate](https://github.com/nithinsj-code/crop-mate) | Smart farming app for crop recommendations, expenses, and schemes | React, Vite, Express, Gemini, Supabase |
-| [naturo-crop](https://github.com/nithinsj-code/naturo-crop) | Plant disease detection and crop planning assistant | FastAPI, TensorFlow, Ollama, HTML |
-| [SketchGPT](https://github.com/nithinsj-code/SketchGPT) | Web canvas app for creating drawings with AI integration | React, Flask, Google Gemini, Pillow |
-| [xbridge](https://github.com/nithinsj-code/xbridge) | Browser extension to continue AI chats across platforms | JavaScript, Chrome Extension APIs |
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/stats.svg" width="100%" alt="GitHub activity stats: contributions, active days, longest streak, and current streak" />
-
-<sub>Updated every 12 hours via GitHub Actions.</sub>
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake.svg" width="100%" alt="Contribution snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Nithin S J — Full-stack AI product builder" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
-</div>
+I'm Nithin S J, a B.Tech Artificial Intelligence and Data Science student building full-stack AI
+products solo — from database schema and model logic to deployed UI. I also take on freelance web
+development work. Most of what I ship sits between voice AI, LLM workflows, and applied computer
+vision.
 
 ---
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/capabilities-light.svg">
+  <img alt="Capability map across five areas tied to real repositories" src="./assets/capabilities-dark.svg" width="100%">
+</picture>
 
-<img src="./assets/footer.svg" width="100%" alt="" />
+---
 
-**Open to internships and freelance work.** Reach out on [LinkedIn](https://www.linkedin.com/in/nithin-sj) or via [sjnithincode@gmail.com](mailto:sjnithincode@gmail.com).
+### What I build
 
-</div>
+**LLM apps and agents** — structured pipelines that route between providers, validate outputs, and
+stay responsive under load. In
+[Pitch2Scale's router](https://github.com/nithinsj-code/Pitch2Scale/blob/main/lib/ai/router.ts),
+requests use Groq for fast streaming and Gemini Flash or Pro for depth, with latency and routing
+logged to Supabase. In
+[DraftRex's voice analyzer](https://github.com/nithinsj-code/draftrex/blob/main/apps/api/app/services/voice_analyzer.py),
+client writing samples are distilled into schema-validated JSON profiles tailored to each account.
+
+**Voice AI** — interfaces built for people who shouldn't have to read or type through a web form.
+[JustSpeak](https://github.com/nithinsj-code/JustSpeak) replaces an old-age pension form with a
+Tamil/English voice loop driven by a strict
+[state machine](https://github.com/nithinsj-code/JustSpeak/blob/main/backend/services/state_machine.py)
+and a
+[session router](https://github.com/nithinsj-code/JustSpeak/blob/main/backend/routers/session.py)
+with bilingual intent detection, read-back confirmation, mid-flow slot updates, and an optional skip
+after three turns.
+
+**Computer vision** — disciplined evaluation before architecture hype. For
+[pediatric-wrist-fracture-two-view-prediction](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction),
+I compared a single-view DenseNet121 against a shared-encoder two-view fusion model in
+[`src/models.py`](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction/blob/main/src/models.py),
+then wrapped the checkpoint in an in-memory FastAPI + Next.js Grad-CAM demo in
+[`demo/backend/main.py`](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction/blob/main/demo/backend/main.py).
+*Research use only, not for diagnosis.*
+
+**Full-stack web** — interactive tools built end to end with Next.js, React, TypeScript, and
+Supabase. [WaitWise EV's calculation module](https://github.com/nithinsj-code/waitwise-ev/blob/main/src/lib/calculations.ts)
+models safe reach, road distance, and FIFO port queues across 2,631 Tamil Nadu charging stations
+(*wait times and queues are simulated estimates, not live data*). In
+[Sadhurangam](https://github.com/nithinsj-code/sadhurangam/blob/main/src/hooks/useChessGame.jsx),
+move history is replayed with `chess.js` and synchronized over Supabase Realtime.
+
+**Backend and data** — FastAPI services, Postgres schemas with Row Level Security, and local vector
+retrieval. [DocGenius](https://github.com/nithinsj-code/doc-genius/blob/main/backend/main.py) pairs
+PDF extraction with FAISS similarity search and Gemini embeddings, while
+[Pitch2Scale's schema](https://github.com/nithinsj-code/Pitch2Scale/blob/main/supabase/schema.sql)
+isolates per-user projects and usage logs behind RLS policies.
+
+---
+
+### Selected work
+
+| | |
+|---|---|
+| **[pediatric-wrist-fracture-two-view-prediction](https://github.com/nithinsj-code/pediatric-wrist-fracture-two-view-prediction)** | Two-view (AP + lateral) DenseNet121 study on GRAZPEDWRI-DX with patient-level splits, calibration, and Grad-CAM. Reports a negative result honestly: on 696 locked first-visit test studies (636 patients), learned fusion (`0.9757` AUROC) showed no statistically supported gain over lateral alone (`0.9759`) or score averaging (`0.9783`). **Research use only, not for diagnosis.** |
+| **[JustSpeak](https://github.com/nithinsj-code/JustSpeak)** | Voice-first Tamil/English agent for old-age pension applications. Zero reading or typing required, with mishear retries, read-back confirmation, and Playwright automation against a mock portal. [Live demo](https://justspeak-z.vercel.app). |
+| **[Pitch2Scale](https://github.com/nithinsj-code/Pitch2Scale)** | Dual-LLM workspace that turns a startup idea into a pitch deck outline, market breakdown, speech script, and coach feedback, with PDF and PPTX export. [Live demo](https://pitch2scale.vercel.app). |
+| **[WaitWise EV](https://github.com/nithinsj-code/waitwise-ev)** | Compares EV charging stations by travel + wait + charging time across 2,631 Tamil Nadu locations from the open EV Charge India dataset. **All wait times, occupancy, and queues are simulated estimates, not live data.** [Live demo](https://waitwise-ev.vercel.app). |
+| **[Sadhurangam](https://github.com/nithinsj-code/sadhurangam)** | Real-time multiplayer chess with a neumorphic UI, move replay via `chess.js`, and Supabase Auth, Realtime, and RLS. [Live demo](https://sadhurangam.vercel.app). |
+
+More repositories — including [draftrex](https://github.com/nithinsj-code/draftrex),
+[prep4future-ai](https://github.com/nithinsj-code/prep4future-ai),
+[doc-genius](https://github.com/nithinsj-code/doc-genius),
+[crop-mate](https://github.com/nithinsj-code/crop-mate),
+[naturo-crop](https://github.com/nithinsj-code/naturo-crop),
+[SketchGPT](https://github.com/nithinsj-code/SketchGPT), and
+[xbridge](https://github.com/nithinsj-code/xbridge) — live on
+[GitHub](https://github.com/nithinsj-code?tab=repositories).
+
+---
+
+### What building these taught me
+
+**Strong baselines make every experiment clearer.** In the pediatric wrist fracture study,
+benchmarking learned two-view fusion directly against single-view DenseNet121 and score averaging
+on locked patient-level splits produced a clean, reproducible finding.
+
+**Natural speech works best with calm, guided turns.** Designing JustSpeak around a bilingual state
+machine—with read-back confirmation, mid-flow updates, and voice-only navigation—makes complex
+forms genuinely accessible.
+
+**Right-sizing the model unlocks better product UX.** Routing Pitch2Scale between Groq for speed
+and Gemini for depth lets each deliverable feel fast while keeping structured outputs consistent.
+DraftRex applies the same idea with per-client JSON voice profiles.
+
+**Transparency is a feature.** WaitWise EV pairs real Tamil Nadu station coordinates with clear
+labels for simulated queues, and the wrist fracture demo pairs Grad-CAM visuals with an explicit
+research-only notice.
+
+---
+
+### How JustSpeak runs
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
+  <img alt="JustSpeak state machine showing greeting, intent capture, slot filling with a three-retry mishear loop, confirmation with repeat or correct branch, submit, and done" src="./assets/pipeline-dark.svg" width="100%">
+</picture>
+
+Audio moves through a strict state machine in Tamil or English. Unclear turns loop back into
+`SLOT_FILLING` up to three times before offering a skip, and confirmation lets the caller repeat or
+correct a value before saving to Supabase.
+
+---
+
+### Working with
+
+`Python` · `TypeScript` · `JavaScript` · `Next.js` · `React` · `Vite` · `Tailwind CSS` · `FastAPI` · `Flask` · `Express` · `Supabase` · `PostgreSQL` · `PyTorch` · `TensorFlow` · `Google Gemini` · `Groq` · `Ollama` · `FAISS` · `Playwright` · `Three.js` · `Leaflet` · `Zustand` · `Zod` · `pytest` · `Vercel` · `Render`
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/stats.svg">
+  <img alt="GitHub activity stats: contributions, active days, longest streak, and current streak" src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/stats.svg" width="100%">
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake.svg">
+  <img alt="Contribution graph rendered as a snake" src="https://raw.githubusercontent.com/nithinsj-code/nithinsj-code/output/snake.svg" width="100%">
+</picture>
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/nithin-sj) · [sjnithincode@gmail.com](mailto:sjnithincode@gmail.com)

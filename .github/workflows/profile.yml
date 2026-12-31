@@ -33,10 +33,10 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
-      - name: Generate GitHub activity stats SVG
+      - name: Generate GitHub activity stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/stats.py --user "${{ github.repository_owner }}" --out dist/stats.svg
+        run: python scripts/stats.py --user "${{ github.repository_owner }}" --out-dir dist
 
       - name: Push generated assets to output branch
         uses: crazy-max/ghaction-github-pages@v4
